@@ -1,0 +1,91 @@
+{
+  "products": [
+    {
+      "name": "Shirt Dress",
+      "description": "A flowing dress with a defined waist and full skirt. Kora Studio's shirt dress in teal, made for women.",
+      "price": 9090,
+      "currency": "PKR",
+      "category": "Dresses",
+      "gender": "women",
+      "colour": "Teal",
+      "season": "summer",
+      "occasion": "casual",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "product_url": "https://korastudio.example/products/shirt-dress-women-teal",
+      "image_urls": [
+        "/static/catalogue/feed-kora-001-front.jpg",
+        "/static/catalogue/feed-kora-001-back.jpg"
+      ]
+    },
+    {
+      "name": "Square Neck Top",
+      "description": "A fitted top with short sleeves and a softly shaped hem. Kora Studio's square neck top in mustard, made for women.",
+      "price": 2490,
+      "currency": "PKR",
+      "category": "Tops",
+      "gender": "women",
+      "colour": "Mustard",
+      "season": "summer",
+      "occasion": "casual",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "product_url": "https://korastudio.example/products/square-neck-top-women-mustard",
+      "image_urls": [
+        "/static/catalogue/feed-kora-002-front.jpg",
+        "/static/catalogue/feed-kora-002-back.jpg"
+      ]
+    },
+    {
+      "name": "Silk Scarf Top",
+      "description": "A fitted top with short sleeves and a softly shaped hem. Kora Studio's square neck top in mustard, made for women.",
+      "price": 2490,
+      "currency": "RUPEES",
+      "category": "Tops",
+      "gender": "women",
+      "colour": "Mustard",
+      "season": "summer",
+      "occasion": "casual",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "product_url": "https://korastudio.example/products/silk-scarf-top",
+      "image_urls": [
+        "/static/catalogue/feed-kora-002-front.jpg",
+        "/static/catalogue/feed-kora-002-back.jpg"
+      ]
+    },
+    {
+      "name": "Linen Day Dress",
+      "description": "A flowing dress with a defined waist and full skirt. Kora Studio's shirt dress in teal, made for women.",
+      "price": 9090,
+      "currency": "PKR",
+      "category": "Dresses",
+      "gender": "women",
+      "colour": "Teal",
+      "season": "summer",
+      "occasion": "casual",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "product_url": "https://korastudio.example/products/linen-day-dress",
+      "image_urls": []
+    }
+  ]
+}
