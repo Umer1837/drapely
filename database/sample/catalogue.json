@@ -1,0 +1,2147 @@
+[
+  {
+    "brand": "Northline",
+    "name": "Organic Cotton Tee",
+    "description": "A soft, breathable everyday T-shirt with a ribbed neckline. Northline's organic cotton tee in grey, made for men.",
+    "price": 2890,
+    "currency": "PKR",
+    "category": "T-Shirts",
+    "gender": "men",
+    "colour": "Grey",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://northline.example/products/organic-cotton-tee-men-grey",
+    "image_urls": [
+      "/static/catalogue/northline-001-front.jpg",
+      "/static/catalogue/northline-001-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Boxy Fit Tee",
+    "description": "A soft, breathable everyday T-shirt with a ribbed neckline. Northline's boxy fit tee in beige, made for men.",
+    "price": 2490,
+    "currency": "PKR",
+    "category": "T-Shirts",
+    "gender": "men",
+    "colour": "Beige",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://northline.example/products/boxy-fit-tee-men-beige",
+    "image_urls": [
+      "/static/catalogue/northline-002-front.jpg",
+      "/static/catalogue/northline-002-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Heavyweight Pocket Tee",
+    "description": "Heavyweight jersey with a patch chest pocket and a relaxed fit. Northline's heavyweight pocket tee in grey, made for men.",
+    "price": 3490,
+    "currency": "PKR",
+    "category": "T-Shirts",
+    "gender": "men",
+    "colour": "Grey",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://northline.example/products/heavyweight-pocket-tee-men-grey",
+    "image_urls": [
+      "/static/catalogue/northline-003-front.jpg",
+      "/static/catalogue/northline-003-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Chambray Work Shirt",
+    "description": "A collared shirt with a full button placket and chest pocket. Northline's chambray work shirt in olive, made for men.",
+    "price": 4990,
+    "currency": "PKR",
+    "category": "Shirts",
+    "gender": "men",
+    "colour": "Olive",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://northline.example/products/chambray-work-shirt-men-olive",
+    "image_urls": [
+      "/static/catalogue/northline-004-front.jpg",
+      "/static/catalogue/northline-004-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Cotton Voile Shirt",
+    "description": "A collared shirt with a full button placket and chest pocket. Northline's cotton voile shirt in beige, made for men.",
+    "price": 6690,
+    "currency": "PKR",
+    "category": "Shirts",
+    "gender": "men",
+    "colour": "Beige",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://northline.example/products/cotton-voile-shirt-men-beige",
+    "image_urls": [
+      "/static/catalogue/northline-005-front.jpg",
+      "/static/catalogue/northline-005-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Satin Collared Shirt",
+    "description": "A collared shirt with a full button placket and chest pocket. Northline's satin collared shirt in grey, made for men.",
+    "price": 4690,
+    "currency": "PKR",
+    "category": "Shirts",
+    "gender": "men",
+    "colour": "Grey",
+    "season": "all-season",
+    "occasion": "party",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://northline.example/products/satin-collared-shirt-men-grey",
+    "image_urls": [
+      "/static/catalogue/northline-006-front.jpg",
+      "/static/catalogue/northline-006-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Knitted Polo",
+    "description": "A classic polo with a ribbed collar and three-button placket. Northline's knitted polo in olive, made for men.",
+    "price": 2990,
+    "currency": "PKR",
+    "category": "Polos",
+    "gender": "men",
+    "colour": "Olive",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://northline.example/products/knitted-polo-men-olive",
+    "image_urls": [
+      "/static/catalogue/northline-007-front.jpg",
+      "/static/catalogue/northline-007-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Performance Polo",
+    "description": "A classic polo with a ribbed collar and three-button placket. Northline's performance polo in black, made for men.",
+    "price": 3690,
+    "currency": "PKR",
+    "category": "Polos",
+    "gender": "men",
+    "colour": "Black",
+    "season": "summer",
+    "occasion": "sports",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://northline.example/products/performance-polo-men-black",
+    "image_urls": [
+      "/static/catalogue/northline-008-front.jpg",
+      "/static/catalogue/northline-008-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Linen Drawstring Trousers",
+    "description": "Tailored trousers with a pressed crease and slanted side pockets. Northline's linen drawstring trousers in sky blue, made for men.",
+    "price": 6590,
+    "currency": "PKR",
+    "category": "Trousers",
+    "gender": "men",
+    "colour": "Sky Blue",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "product_url": "https://northline.example/products/linen-drawstring-trousers-men-sky-blue",
+    "image_urls": [
+      "/static/catalogue/northline-009-front.jpg",
+      "/static/catalogue/northline-009-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Cotton Shalwar",
+    "description": "Tailored trousers with a pressed crease and slanted side pockets. Northline's cotton shalwar in black, made for men.",
+    "price": 3690,
+    "currency": "PKR",
+    "category": "Trousers",
+    "gender": "men",
+    "colour": "Black",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://northline.example/products/cotton-shalwar-men-black",
+    "image_urls": [
+      "/static/catalogue/northline-010-front.jpg",
+      "/static/catalogue/northline-010-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Training Shorts",
+    "description": "Above-the-knee shorts with side pockets. Northline's training shorts in white, made for men.",
+    "price": 2590,
+    "currency": "PKR",
+    "category": "Shorts",
+    "gender": "men",
+    "colour": "White",
+    "season": "spring",
+    "occasion": "sports",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://northline.example/products/training-shorts-men-white",
+    "image_urls": [
+      "/static/catalogue/northline-011-front.jpg",
+      "/static/catalogue/northline-011-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Linen Shorts",
+    "description": "Above-the-knee shorts with side pockets. Northline's linen shorts in beige, made for men.",
+    "price": 3190,
+    "currency": "PKR",
+    "category": "Shorts",
+    "gender": "men",
+    "colour": "Beige",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://northline.example/products/linen-shorts-men-beige",
+    "image_urls": [
+      "/static/catalogue/northline-012-front.jpg",
+      "/static/catalogue/northline-012-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Tailored Blazer",
+    "description": "A structured outer layer with a full-length front fastening and pockets. Northline's tailored blazer in beige, made for men.",
+    "price": 17690,
+    "currency": "PKR",
+    "category": "Jackets",
+    "gender": "men",
+    "colour": "Beige",
+    "season": "autumn",
+    "occasion": "formal",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://northline.example/products/tailored-blazer-men-beige",
+    "image_urls": [
+      "/static/catalogue/northline-013-front.jpg",
+      "/static/catalogue/northline-013-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Cropped Denim Jacket",
+    "description": "A structured outer layer with a full-length front fastening and pockets. Northline's cropped denim jacket in navy, made for men.",
+    "price": 10490,
+    "currency": "PKR",
+    "category": "Jackets",
+    "gender": "men",
+    "colour": "Navy",
+    "season": "all-season",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://northline.example/products/cropped-denim-jacket-men-navy",
+    "image_urls": [
+      "/static/catalogue/northline-014-front.jpg",
+      "/static/catalogue/northline-014-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Cropped Hoodie",
+    "description": "A brushed-back hoodie with a kangaroo pocket and drawstring hood. Northline's cropped hoodie in beige, made for men.",
+    "price": 5390,
+    "currency": "PKR",
+    "category": "Hoodies",
+    "gender": "men",
+    "colour": "Beige",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://northline.example/products/cropped-hoodie-men-beige",
+    "image_urls": [
+      "/static/catalogue/northline-015-front.jpg",
+      "/static/catalogue/northline-015-back.jpg"
+    ]
+  },
+  {
+    "brand": "Northline",
+    "name": "Heavyweight Hoodie",
+    "description": "A brushed-back hoodie with a kangaroo pocket and drawstring hood. Northline's heavyweight hoodie in beige, made for men.",
+    "price": 7390,
+    "currency": "PKR",
+    "category": "Hoodies",
+    "gender": "men",
+    "colour": "Beige",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://northline.example/products/heavyweight-hoodie-men-beige",
+    "image_urls": [
+      "/static/catalogue/northline-016-front.jpg",
+      "/static/catalogue/northline-016-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Wrap Front Top",
+    "description": "A fitted top with short sleeves and a softly shaped hem. Kora Studio's wrap front top in green, made for women.",
+    "price": 4790,
+    "currency": "PKR",
+    "category": "Tops",
+    "gender": "women",
+    "colour": "Green",
+    "season": "all-season",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/wrap-front-top-women-green",
+    "image_urls": [
+      "/static/catalogue/kora-studio-017-front.jpg",
+      "/static/catalogue/kora-studio-017-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Peplum Top",
+    "description": "A fitted top with short sleeves and a softly shaped hem. Kora Studio's peplum top in cream, made for women.",
+    "price": 2690,
+    "currency": "PKR",
+    "category": "Tops",
+    "gender": "women",
+    "colour": "Cream",
+    "season": "all-season",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://korastudio.example/products/peplum-top-women-cream",
+    "image_urls": [
+      "/static/catalogue/kora-studio-018-front.jpg",
+      "/static/catalogue/kora-studio-018-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Square Neck Top",
+    "description": "A fitted top with short sleeves and a softly shaped hem. Kora Studio's square neck top in lavender, made for women.",
+    "price": 2390,
+    "currency": "PKR",
+    "category": "Tops",
+    "gender": "women",
+    "colour": "Lavender",
+    "season": "autumn",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/square-neck-top-women-lavender",
+    "image_urls": [
+      "/static/catalogue/kora-studio-019-front.jpg",
+      "/static/catalogue/kora-studio-019-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Linen Camisole",
+    "description": "A fitted top with short sleeves and a softly shaped hem. Kora Studio's linen camisole in green, made for women.",
+    "price": 2490,
+    "currency": "PKR",
+    "category": "Tops",
+    "gender": "women",
+    "colour": "Green",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/linen-camisole-women-green",
+    "image_urls": [
+      "/static/catalogue/kora-studio-020-front.jpg",
+      "/static/catalogue/kora-studio-020-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Tiered Maxi Dress",
+    "description": "A flowing dress with a defined waist and full skirt. Kora Studio's tiered maxi dress in cream, made for women.",
+    "price": 13290,
+    "currency": "PKR",
+    "category": "Dresses",
+    "gender": "women",
+    "colour": "Cream",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/tiered-maxi-dress-women-cream",
+    "image_urls": [
+      "/static/catalogue/kora-studio-021-front.jpg",
+      "/static/catalogue/kora-studio-021-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Shirt Dress",
+    "description": "A flowing dress with a defined waist and full skirt. Kora Studio's shirt dress in green, made for women.",
+    "price": 5290,
+    "currency": "PKR",
+    "category": "Dresses",
+    "gender": "women",
+    "colour": "Green",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://korastudio.example/products/shirt-dress-women-green",
+    "image_urls": [
+      "/static/catalogue/kora-studio-022-front.jpg",
+      "/static/catalogue/kora-studio-022-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Slip Dress",
+    "description": "A flowing dress with a defined waist and full skirt. Kora Studio's slip dress in rust, made for women.",
+    "price": 10390,
+    "currency": "PKR",
+    "category": "Dresses",
+    "gender": "women",
+    "colour": "Rust",
+    "season": "spring",
+    "occasion": "party",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/slip-dress-women-rust",
+    "image_urls": [
+      "/static/catalogue/kora-studio-023-front.jpg",
+      "/static/catalogue/kora-studio-023-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Sequin Party Dress",
+    "description": "A flowing dress with a defined waist and full skirt. Kora Studio's sequin party dress in green, made for women.",
+    "price": 6490,
+    "currency": "PKR",
+    "category": "Dresses",
+    "gender": "women",
+    "colour": "Green",
+    "season": "spring",
+    "occasion": "party",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/sequin-party-dress-women-green",
+    "image_urls": [
+      "/static/catalogue/kora-studio-024-front.jpg",
+      "/static/catalogue/kora-studio-024-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Satin Midi Skirt",
+    "description": "A pleated skirt with a structured waistband. Kora Studio's satin midi skirt in pink, made for women.",
+    "price": 4790,
+    "currency": "PKR",
+    "category": "Skirts",
+    "gender": "women",
+    "colour": "Pink",
+    "season": "all-season",
+    "occasion": "party",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/satin-midi-skirt-women-pink",
+    "image_urls": [
+      "/static/catalogue/kora-studio-025-front.jpg",
+      "/static/catalogue/kora-studio-025-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Tiered Maxi Skirt",
+    "description": "A pleated skirt with a structured waistband. Kora Studio's tiered maxi skirt in black, made for women.",
+    "price": 6590,
+    "currency": "PKR",
+    "category": "Skirts",
+    "gender": "women",
+    "colour": "Black",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/tiered-maxi-skirt-women-black",
+    "image_urls": [
+      "/static/catalogue/kora-studio-026-front.jpg",
+      "/static/catalogue/kora-studio-026-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Pleated A-Line Skirt",
+    "description": "A pleated skirt with a structured waistband. Kora Studio's pleated a-line skirt in sky blue, made for women.",
+    "price": 5190,
+    "currency": "PKR",
+    "category": "Skirts",
+    "gender": "women",
+    "colour": "Sky Blue",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://korastudio.example/products/pleated-a-line-skirt-women-sky-blue",
+    "image_urls": [
+      "/static/catalogue/kora-studio-027-front.jpg",
+      "/static/catalogue/kora-studio-027-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Relaxed Linen Shirt",
+    "description": "A collared shirt with a full button placket and chest pocket. Kora Studio's relaxed linen shirt in pink, made for women.",
+    "price": 3990,
+    "currency": "PKR",
+    "category": "Shirts",
+    "gender": "women",
+    "colour": "Pink",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://korastudio.example/products/relaxed-linen-shirt-women-pink",
+    "image_urls": [
+      "/static/catalogue/kora-studio-028-front.jpg",
+      "/static/catalogue/kora-studio-028-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Poplin Formal Shirt",
+    "description": "A collared shirt with a full button placket and chest pocket. Kora Studio's poplin formal shirt in lavender, made for women.",
+    "price": 5090,
+    "currency": "PKR",
+    "category": "Shirts",
+    "gender": "women",
+    "colour": "Lavender",
+    "season": "spring",
+    "occasion": "formal",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/poplin-formal-shirt-women-lavender",
+    "image_urls": [
+      "/static/catalogue/kora-studio-029-front.jpg",
+      "/static/catalogue/kora-studio-029-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Utility Field Jacket",
+    "description": "A structured outer layer with a full-length front fastening and pockets. Kora Studio's utility field jacket in sky blue, made for women.",
+    "price": 15090,
+    "currency": "PKR",
+    "category": "Jackets",
+    "gender": "women",
+    "colour": "Sky Blue",
+    "season": "autumn",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/utility-field-jacket-women-sky-blue",
+    "image_urls": [
+      "/static/catalogue/kora-studio-030-front.jpg",
+      "/static/catalogue/kora-studio-030-back.jpg"
+    ]
+  },
+  {
+    "brand": "Kora Studio",
+    "name": "Tailored Blazer",
+    "description": "A structured outer layer with a full-length front fastening and pockets. Kora Studio's tailored blazer in rust, made for women.",
+    "price": 12290,
+    "currency": "PKR",
+    "category": "Jackets",
+    "gender": "women",
+    "colour": "Rust",
+    "season": "all-season",
+    "occasion": "formal",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://korastudio.example/products/tailored-blazer-women-rust",
+    "image_urls": [
+      "/static/catalogue/kora-studio-031-front.jpg",
+      "/static/catalogue/kora-studio-031-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Relaxed Taper Jeans",
+    "description": "Five-pocket denim with contrast stitching and a button fly. Seamwell's relaxed taper jeans in denim, made for men.",
+    "price": 4590,
+    "currency": "PKR",
+    "category": "Jeans",
+    "gender": "men",
+    "colour": "Denim",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://seamwell.example/products/relaxed-taper-jeans-men-denim",
+    "image_urls": [
+      "/static/catalogue/seamwell-032-front.jpg",
+      "/static/catalogue/seamwell-032-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "High-Rise Skinny Jeans",
+    "description": "Five-pocket denim with contrast stitching and a button fly. Seamwell's high-rise skinny jeans in navy, made for men.",
+    "price": 4890,
+    "currency": "PKR",
+    "category": "Jeans",
+    "gender": "men",
+    "colour": "Navy",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://seamwell.example/products/high-rise-skinny-jeans-men-navy",
+    "image_urls": [
+      "/static/catalogue/seamwell-033-front.jpg",
+      "/static/catalogue/seamwell-033-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Wide Leg Jeans",
+    "description": "Five-pocket denim with contrast stitching and a button fly. Seamwell's wide leg jeans in black, made for men.",
+    "price": 5490,
+    "currency": "PKR",
+    "category": "Jeans",
+    "gender": "men",
+    "colour": "Black",
+    "season": "all-season",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://seamwell.example/products/wide-leg-jeans-men-black",
+    "image_urls": [
+      "/static/catalogue/seamwell-034-front.jpg",
+      "/static/catalogue/seamwell-034-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Mom Fit Jeans",
+    "description": "Five-pocket denim with contrast stitching and a button fly. Seamwell's mom fit jeans in grey, made for men.",
+    "price": 4090,
+    "currency": "PKR",
+    "category": "Jeans",
+    "gender": "men",
+    "colour": "Grey",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://seamwell.example/products/mom-fit-jeans-men-grey",
+    "image_urls": [
+      "/static/catalogue/seamwell-035-front.jpg",
+      "/static/catalogue/seamwell-035-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Bootcut Jeans",
+    "description": "Five-pocket denim with contrast stitching and a button fly. Seamwell's bootcut jeans in grey, made for women.",
+    "price": 8290,
+    "currency": "PKR",
+    "category": "Jeans",
+    "gender": "women",
+    "colour": "Grey",
+    "season": "all-season",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://seamwell.example/products/bootcut-jeans-women-grey",
+    "image_urls": [
+      "/static/catalogue/seamwell-036-front.jpg",
+      "/static/catalogue/seamwell-036-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Selvedge Jeans",
+    "description": "Five-pocket denim with contrast stitching and a button fly. Seamwell's selvedge jeans in black, made for women.",
+    "price": 7590,
+    "currency": "PKR",
+    "category": "Jeans",
+    "gender": "women",
+    "colour": "Black",
+    "season": "autumn",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://seamwell.example/products/selvedge-jeans-women-black",
+    "image_urls": [
+      "/static/catalogue/seamwell-037-front.jpg",
+      "/static/catalogue/seamwell-037-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Slim Fit Jeans",
+    "description": "Five-pocket denim with contrast stitching and a button fly. Seamwell's slim fit jeans in sky blue, made for women.",
+    "price": 6490,
+    "currency": "PKR",
+    "category": "Jeans",
+    "gender": "women",
+    "colour": "Sky Blue",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://seamwell.example/products/slim-fit-jeans-women-sky-blue",
+    "image_urls": [
+      "/static/catalogue/seamwell-038-front.jpg",
+      "/static/catalogue/seamwell-038-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Straight Leg Jeans",
+    "description": "Five-pocket denim with contrast stitching and a button fly. Seamwell's straight leg jeans in grey, made for women.",
+    "price": 6390,
+    "currency": "PKR",
+    "category": "Jeans",
+    "gender": "women",
+    "colour": "Grey",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://seamwell.example/products/straight-leg-jeans-women-grey",
+    "image_urls": [
+      "/static/catalogue/seamwell-039-front.jpg",
+      "/static/catalogue/seamwell-039-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Quilted Puffer Jacket",
+    "description": "A structured outer layer with a full-length front fastening and pockets. Seamwell's quilted puffer jacket in denim, made for men.",
+    "price": 15790,
+    "currency": "PKR",
+    "category": "Jackets",
+    "gender": "men",
+    "colour": "Denim",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://seamwell.example/products/quilted-puffer-jacket-men-denim",
+    "image_urls": [
+      "/static/catalogue/seamwell-040-front.jpg",
+      "/static/catalogue/seamwell-040-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Utility Field Jacket",
+    "description": "A structured outer layer with a full-length front fastening and pockets. Seamwell's utility field jacket in sky blue, made for men.",
+    "price": 17490,
+    "currency": "PKR",
+    "category": "Jackets",
+    "gender": "men",
+    "colour": "Sky Blue",
+    "season": "all-season",
+    "occasion": "casual",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://seamwell.example/products/utility-field-jacket-men-sky-blue",
+    "image_urls": [
+      "/static/catalogue/seamwell-041-front.jpg",
+      "/static/catalogue/seamwell-041-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Tailored Blazer",
+    "description": "A structured outer layer with a full-length front fastening and pockets. Seamwell's tailored blazer in sky blue, made for women.",
+    "price": 11890,
+    "currency": "PKR",
+    "category": "Jackets",
+    "gender": "women",
+    "colour": "Sky Blue",
+    "season": "summer",
+    "occasion": "formal",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://seamwell.example/products/tailored-blazer-women-sky-blue",
+    "image_urls": [
+      "/static/catalogue/seamwell-042-front.jpg",
+      "/static/catalogue/seamwell-042-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Cropped Denim Jacket",
+    "description": "A structured outer layer with a full-length front fastening and pockets. Seamwell's cropped denim jacket in black, made for women.",
+    "price": 15090,
+    "currency": "PKR",
+    "category": "Jackets",
+    "gender": "women",
+    "colour": "Black",
+    "season": "autumn",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://seamwell.example/products/cropped-denim-jacket-women-black",
+    "image_urls": [
+      "/static/catalogue/seamwell-043-front.jpg",
+      "/static/catalogue/seamwell-043-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Poplin Formal Shirt",
+    "description": "A collared shirt with a full button placket and chest pocket. Seamwell's poplin formal shirt in grey, made for men.",
+    "price": 6490,
+    "currency": "PKR",
+    "category": "Shirts",
+    "gender": "men",
+    "colour": "Grey",
+    "season": "autumn",
+    "occasion": "formal",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://seamwell.example/products/poplin-formal-shirt-men-grey",
+    "image_urls": [
+      "/static/catalogue/seamwell-044-front.jpg",
+      "/static/catalogue/seamwell-044-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Flannel Check Shirt",
+    "description": "A collared shirt with a full button placket and chest pocket. Seamwell's flannel check shirt in sky blue, made for men.",
+    "price": 5090,
+    "currency": "PKR",
+    "category": "Shirts",
+    "gender": "men",
+    "colour": "Sky Blue",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://seamwell.example/products/flannel-check-shirt-men-sky-blue",
+    "image_urls": [
+      "/static/catalogue/seamwell-045-front.jpg",
+      "/static/catalogue/seamwell-045-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Denim Shorts",
+    "description": "Above-the-knee shorts with side pockets. Seamwell's denim shorts in navy, made for men.",
+    "price": 2990,
+    "currency": "PKR",
+    "category": "Shorts",
+    "gender": "men",
+    "colour": "Navy",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "30",
+      "32",
+      "34"
+    ],
+    "product_url": "https://seamwell.example/products/denim-shorts-men-navy",
+    "image_urls": [
+      "/static/catalogue/seamwell-046-front.jpg",
+      "/static/catalogue/seamwell-046-back.jpg"
+    ]
+  },
+  {
+    "brand": "Seamwell",
+    "name": "Chino Shorts",
+    "description": "Above-the-knee shorts with side pockets. Seamwell's chino shorts in denim, made for men.",
+    "price": 2990,
+    "currency": "PKR",
+    "category": "Shorts",
+    "gender": "men",
+    "colour": "Denim",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://seamwell.example/products/chino-shorts-men-denim",
+    "image_urls": [
+      "/static/catalogue/seamwell-047-front.jpg",
+      "/static/catalogue/seamwell-047-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Silk Festive Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's silk festive kurta in navy, made for men.",
+    "price": 7690,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "men",
+    "colour": "Navy",
+    "season": "autumn",
+    "occasion": "festive",
+    "sizes": [
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://indigoandoak.example/products/silk-festive-kurta-men-navy",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-048-front.jpg",
+      "/static/catalogue/indigo-and-oak-048-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Printed A-Line Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's printed a-line kurta in teal, made for men.",
+    "price": 9590,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "men",
+    "colour": "Teal",
+    "season": "all-season",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://indigoandoak.example/products/printed-a-line-kurta-men-teal",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-049-front.jpg",
+      "/static/catalogue/indigo-and-oak-049-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Jacquard Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's jacquard kurta in mustard, made for men.",
+    "price": 10090,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "men",
+    "colour": "Mustard",
+    "season": "autumn",
+    "occasion": "festive",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://indigoandoak.example/products/jacquard-kurta-men-mustard",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-050-front.jpg",
+      "/static/catalogue/indigo-and-oak-050-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Block Print Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's block print kurta in teal, made for men.",
+    "price": 7090,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "men",
+    "colour": "Teal",
+    "season": "all-season",
+    "occasion": "casual",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://indigoandoak.example/products/block-print-kurta-men-teal",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-051-front.jpg",
+      "/static/catalogue/indigo-and-oak-051-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Embroidered Lawn Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's embroidered lawn kurta in green, made for men.",
+    "price": 6090,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "men",
+    "colour": "Green",
+    "season": "spring",
+    "occasion": "festive",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://indigoandoak.example/products/embroidered-lawn-kurta-men-green",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-052-front.jpg",
+      "/static/catalogue/indigo-and-oak-052-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Cotton Straight Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's cotton straight kurta in beige, made for men.",
+    "price": 7090,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "men",
+    "colour": "Beige",
+    "season": "all-season",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://indigoandoak.example/products/cotton-straight-kurta-men-beige",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-053-front.jpg",
+      "/static/catalogue/indigo-and-oak-053-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Khaddar Winter Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's khaddar winter kurta in green, made for women.",
+    "price": 11490,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "women",
+    "colour": "Green",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://indigoandoak.example/products/khaddar-winter-kurta-women-green",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-054-front.jpg",
+      "/static/catalogue/indigo-and-oak-054-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Chikankari Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's chikankari kurta in maroon, made for women.",
+    "price": 8990,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "women",
+    "colour": "Maroon",
+    "season": "autumn",
+    "occasion": "festive",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://indigoandoak.example/products/chikankari-kurta-women-maroon",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-055-front.jpg",
+      "/static/catalogue/indigo-and-oak-055-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Silk Festive Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's silk festive kurta in navy, made for women.",
+    "price": 9490,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "women",
+    "colour": "Navy",
+    "season": "all-season",
+    "occasion": "festive",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://indigoandoak.example/products/silk-festive-kurta-women-navy",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-056-front.jpg",
+      "/static/catalogue/indigo-and-oak-056-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Printed A-Line Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's printed a-line kurta in mustard, made for women.",
+    "price": 9590,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "women",
+    "colour": "Mustard",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://indigoandoak.example/products/printed-a-line-kurta-women-mustard",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-057-front.jpg",
+      "/static/catalogue/indigo-and-oak-057-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Jacquard Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's jacquard kurta in beige, made for women.",
+    "price": 3990,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "women",
+    "colour": "Beige",
+    "season": "all-season",
+    "occasion": "festive",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://indigoandoak.example/products/jacquard-kurta-women-beige",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-058-front.jpg",
+      "/static/catalogue/indigo-and-oak-058-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Block Print Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Indigo & Oak's block print kurta in navy, made for women.",
+    "price": 11590,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "women",
+    "colour": "Navy",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://indigoandoak.example/products/block-print-kurta-women-navy",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-059-front.jpg",
+      "/static/catalogue/indigo-and-oak-059-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Linen Drawstring Trousers",
+    "description": "Tailored trousers with a pressed crease and slanted side pockets. Indigo & Oak's linen drawstring trousers in teal, made for men.",
+    "price": 5590,
+    "currency": "PKR",
+    "category": "Trousers",
+    "gender": "men",
+    "colour": "Teal",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://indigoandoak.example/products/linen-drawstring-trousers-men-teal",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-060-front.jpg",
+      "/static/catalogue/indigo-and-oak-060-back.jpg"
+    ]
+  },
+  {
+    "brand": "Indigo & Oak",
+    "name": "Cotton Shalwar",
+    "description": "Tailored trousers with a pressed crease and slanted side pockets. Indigo & Oak's cotton shalwar in cream, made for men.",
+    "price": 3690,
+    "currency": "PKR",
+    "category": "Trousers",
+    "gender": "men",
+    "colour": "Cream",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "product_url": "https://indigoandoak.example/products/cotton-shalwar-men-cream",
+    "image_urls": [
+      "/static/catalogue/indigo-and-oak-061-front.jpg",
+      "/static/catalogue/indigo-and-oak-061-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Organic Cotton Tee",
+    "description": "A soft, breathable everyday T-shirt with a ribbed neckline. Lumen Basics's organic cotton tee in navy, made for everyone.",
+    "price": 2990,
+    "currency": "PKR",
+    "category": "T-Shirts",
+    "gender": "unisex",
+    "colour": "Navy",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://lumenbasics.example/products/organic-cotton-tee-unisex-navy",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-062-front.jpg",
+      "/static/catalogue/lumen-basics-062-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Boxy Fit Tee",
+    "description": "A soft, breathable everyday T-shirt with a ribbed neckline. Lumen Basics's boxy fit tee in brown, made for everyone.",
+    "price": 2790,
+    "currency": "PKR",
+    "category": "T-Shirts",
+    "gender": "unisex",
+    "colour": "Brown",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://lumenbasics.example/products/boxy-fit-tee-unisex-brown",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-063-front.jpg",
+      "/static/catalogue/lumen-basics-063-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Supima V-Neck Tee",
+    "description": "A soft, breathable everyday T-shirt with a ribbed neckline. Lumen Basics's supima v-neck tee in black, made for everyone.",
+    "price": 1490,
+    "currency": "PKR",
+    "category": "T-Shirts",
+    "gender": "unisex",
+    "colour": "Black",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://lumenbasics.example/products/supima-v-neck-tee-unisex-black",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-064-front.jpg",
+      "/static/catalogue/lumen-basics-064-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Graphic Logo Tee",
+    "description": "A soft, breathable everyday T-shirt with a ribbed neckline. Lumen Basics's graphic logo tee in olive, made for everyone.",
+    "price": 3490,
+    "currency": "PKR",
+    "category": "T-Shirts",
+    "gender": "unisex",
+    "colour": "Olive",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://lumenbasics.example/products/graphic-logo-tee-unisex-olive",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-065-front.jpg",
+      "/static/catalogue/lumen-basics-065-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Heavyweight Pocket Tee",
+    "description": "Heavyweight jersey with a patch chest pocket and a relaxed fit. Lumen Basics's heavyweight pocket tee in black, made for everyone.",
+    "price": 3190,
+    "currency": "PKR",
+    "category": "T-Shirts",
+    "gender": "unisex",
+    "colour": "Black",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://lumenbasics.example/products/heavyweight-pocket-tee-unisex-black",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-066-front.jpg",
+      "/static/catalogue/lumen-basics-066-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Embroidered Sweatshirt",
+    "description": "A crew-neck sweatshirt with ribbed cuffs and hem. Lumen Basics's embroidered sweatshirt in navy, made for everyone.",
+    "price": 3490,
+    "currency": "PKR",
+    "category": "Sweatshirts",
+    "gender": "unisex",
+    "colour": "Navy",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://lumenbasics.example/products/embroidered-sweatshirt-unisex-navy",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-067-front.jpg",
+      "/static/catalogue/lumen-basics-067-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Crewneck Sweatshirt",
+    "description": "A crew-neck sweatshirt with ribbed cuffs and hem. Lumen Basics's crewneck sweatshirt in black, made for everyone.",
+    "price": 6390,
+    "currency": "PKR",
+    "category": "Sweatshirts",
+    "gender": "unisex",
+    "colour": "Black",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://lumenbasics.example/products/crewneck-sweatshirt-unisex-black",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-068-front.jpg",
+      "/static/catalogue/lumen-basics-068-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Loopback Sweatshirt",
+    "description": "A crew-neck sweatshirt with ribbed cuffs and hem. Lumen Basics's loopback sweatshirt in white, made for everyone.",
+    "price": 5690,
+    "currency": "PKR",
+    "category": "Sweatshirts",
+    "gender": "unisex",
+    "colour": "White",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "product_url": "https://lumenbasics.example/products/loopback-sweatshirt-unisex-white",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-069-front.jpg",
+      "/static/catalogue/lumen-basics-069-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Oversized Sweatshirt",
+    "description": "A crew-neck sweatshirt with ribbed cuffs and hem. Lumen Basics's oversized sweatshirt in black, made for everyone.",
+    "price": 4090,
+    "currency": "PKR",
+    "category": "Sweatshirts",
+    "gender": "unisex",
+    "colour": "Black",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://lumenbasics.example/products/oversized-sweatshirt-unisex-black",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-070-front.jpg",
+      "/static/catalogue/lumen-basics-070-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Fleece Hoodie",
+    "description": "A brushed-back hoodie with a kangaroo pocket and drawstring hood. Lumen Basics's fleece hoodie in grey, made for men.",
+    "price": 7490,
+    "currency": "PKR",
+    "category": "Hoodies",
+    "gender": "men",
+    "colour": "Grey",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://lumenbasics.example/products/fleece-hoodie-men-grey",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-071-front.jpg",
+      "/static/catalogue/lumen-basics-071-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Cropped Hoodie",
+    "description": "A brushed-back hoodie with a kangaroo pocket and drawstring hood. Lumen Basics's cropped hoodie in olive, made for men.",
+    "price": 6090,
+    "currency": "PKR",
+    "category": "Hoodies",
+    "gender": "men",
+    "colour": "Olive",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://lumenbasics.example/products/cropped-hoodie-men-olive",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-072-front.jpg",
+      "/static/catalogue/lumen-basics-072-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Heavyweight Hoodie",
+    "description": "A brushed-back hoodie with a kangaroo pocket and drawstring hood. Lumen Basics's heavyweight hoodie in black, made for women.",
+    "price": 5490,
+    "currency": "PKR",
+    "category": "Hoodies",
+    "gender": "women",
+    "colour": "Black",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://lumenbasics.example/products/heavyweight-hoodie-women-black",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-073-front.jpg",
+      "/static/catalogue/lumen-basics-073-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Pullover Hoodie",
+    "description": "A brushed-back hoodie with a kangaroo pocket and drawstring hood. Lumen Basics's pullover hoodie in brown, made for women.",
+    "price": 4990,
+    "currency": "PKR",
+    "category": "Hoodies",
+    "gender": "women",
+    "colour": "Brown",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://lumenbasics.example/products/pullover-hoodie-women-brown",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-074-front.jpg",
+      "/static/catalogue/lumen-basics-074-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Puff Sleeve Blouse",
+    "description": "A fitted top with short sleeves and a softly shaped hem. Lumen Basics's puff sleeve blouse in beige, made for women.",
+    "price": 3590,
+    "currency": "PKR",
+    "category": "Tops",
+    "gender": "women",
+    "colour": "Beige",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://lumenbasics.example/products/puff-sleeve-blouse-women-beige",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-075-front.jpg",
+      "/static/catalogue/lumen-basics-075-back.jpg"
+    ]
+  },
+  {
+    "brand": "Lumen Basics",
+    "name": "Wrap Front Top",
+    "description": "A fitted top with short sleeves and a softly shaped hem. Lumen Basics's wrap front top in brown, made for women.",
+    "price": 4290,
+    "currency": "PKR",
+    "category": "Tops",
+    "gender": "women",
+    "colour": "Brown",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://lumenbasics.example/products/wrap-front-top-women-brown",
+    "image_urls": [
+      "/static/catalogue/lumen-basics-076-front.jpg",
+      "/static/catalogue/lumen-basics-076-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Tiered Maxi Dress",
+    "description": "A flowing dress with a defined waist and full skirt. Saffron Lane's tiered maxi dress in cream, made for women.",
+    "price": 13890,
+    "currency": "PKR",
+    "category": "Dresses",
+    "gender": "women",
+    "colour": "Cream",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://saffronlane.example/products/tiered-maxi-dress-women-cream",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-077-front.jpg",
+      "/static/catalogue/saffron-lane-077-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Shirt Dress",
+    "description": "A flowing dress with a defined waist and full skirt. Saffron Lane's shirt dress in teal, made for women.",
+    "price": 11090,
+    "currency": "PKR",
+    "category": "Dresses",
+    "gender": "women",
+    "colour": "Teal",
+    "season": "spring",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://saffronlane.example/products/shirt-dress-women-teal",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-078-front.jpg",
+      "/static/catalogue/saffron-lane-078-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Slip Dress",
+    "description": "A flowing dress with a defined waist and full skirt. Saffron Lane's slip dress in maroon, made for women.",
+    "price": 5790,
+    "currency": "PKR",
+    "category": "Dresses",
+    "gender": "women",
+    "colour": "Maroon",
+    "season": "summer",
+    "occasion": "party",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://saffronlane.example/products/slip-dress-women-maroon",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-079-front.jpg",
+      "/static/catalogue/saffron-lane-079-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Sequin Party Dress",
+    "description": "A flowing dress with a defined waist and full skirt. Saffron Lane's sequin party dress in maroon, made for women.",
+    "price": 12590,
+    "currency": "PKR",
+    "category": "Dresses",
+    "gender": "women",
+    "colour": "Maroon",
+    "season": "all-season",
+    "occasion": "party",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://saffronlane.example/products/sequin-party-dress-women-maroon",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-080-front.jpg",
+      "/static/catalogue/saffron-lane-080-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Cotton Straight Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Saffron Lane's cotton straight kurta in red, made for women.",
+    "price": 5190,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "women",
+    "colour": "Red",
+    "season": "autumn",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://saffronlane.example/products/cotton-straight-kurta-women-red",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-081-front.jpg",
+      "/static/catalogue/saffron-lane-081-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Khaddar Winter Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Saffron Lane's khaddar winter kurta in teal, made for women.",
+    "price": 9090,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "women",
+    "colour": "Teal",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://saffronlane.example/products/khaddar-winter-kurta-women-teal",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-082-front.jpg",
+      "/static/catalogue/saffron-lane-082-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Chikankari Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Saffron Lane's chikankari kurta in red, made for women.",
+    "price": 3690,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "women",
+    "colour": "Red",
+    "season": "summer",
+    "occasion": "festive",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://saffronlane.example/products/chikankari-kurta-women-red",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-083-front.jpg",
+      "/static/catalogue/saffron-lane-083-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Silk Festive Kurta",
+    "description": "A long kurta with side slits and a decorated neckline and hem. Saffron Lane's silk festive kurta in lavender, made for women.",
+    "price": 9890,
+    "currency": "PKR",
+    "category": "Kurtas",
+    "gender": "women",
+    "colour": "Lavender",
+    "season": "spring",
+    "occasion": "festive",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://saffronlane.example/products/silk-festive-kurta-women-lavender",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-084-front.jpg",
+      "/static/catalogue/saffron-lane-084-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Satin Midi Skirt",
+    "description": "A pleated skirt with a structured waistband. Saffron Lane's satin midi skirt in teal, made for women.",
+    "price": 4090,
+    "currency": "PKR",
+    "category": "Skirts",
+    "gender": "women",
+    "colour": "Teal",
+    "season": "summer",
+    "occasion": "party",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://saffronlane.example/products/satin-midi-skirt-women-teal",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-085-front.jpg",
+      "/static/catalogue/saffron-lane-085-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Tiered Maxi Skirt",
+    "description": "A pleated skirt with a structured waistband. Saffron Lane's tiered maxi skirt in cream, made for women.",
+    "price": 4090,
+    "currency": "PKR",
+    "category": "Skirts",
+    "gender": "women",
+    "colour": "Cream",
+    "season": "autumn",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://saffronlane.example/products/tiered-maxi-skirt-women-cream",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-086-front.jpg",
+      "/static/catalogue/saffron-lane-086-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Wrap Front Top",
+    "description": "A fitted top with short sleeves and a softly shaped hem. Saffron Lane's wrap front top in cream, made for women.",
+    "price": 3090,
+    "currency": "PKR",
+    "category": "Tops",
+    "gender": "women",
+    "colour": "Cream",
+    "season": "autumn",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://saffronlane.example/products/wrap-front-top-women-cream",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-087-front.jpg",
+      "/static/catalogue/saffron-lane-087-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Peplum Top",
+    "description": "A fitted top with short sleeves and a softly shaped hem. Saffron Lane's peplum top in cream, made for women.",
+    "price": 4690,
+    "currency": "PKR",
+    "category": "Tops",
+    "gender": "women",
+    "colour": "Cream",
+    "season": "all-season",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "product_url": "https://saffronlane.example/products/peplum-top-women-cream",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-088-front.jpg",
+      "/static/catalogue/saffron-lane-088-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Square Neck Top",
+    "description": "A fitted top with short sleeves and a softly shaped hem. Saffron Lane's square neck top in teal, made for women.",
+    "price": 4990,
+    "currency": "PKR",
+    "category": "Tops",
+    "gender": "women",
+    "colour": "Teal",
+    "season": "summer",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://saffronlane.example/products/square-neck-top-women-teal",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-089-front.jpg",
+      "/static/catalogue/saffron-lane-089-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Quilted Puffer Jacket",
+    "description": "A structured outer layer with a full-length front fastening and pockets. Saffron Lane's quilted puffer jacket in lavender, made for women.",
+    "price": 15790,
+    "currency": "PKR",
+    "category": "Jackets",
+    "gender": "women",
+    "colour": "Lavender",
+    "season": "winter",
+    "occasion": "casual",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://saffronlane.example/products/quilted-puffer-jacket-women-lavender",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-090-front.jpg",
+      "/static/catalogue/saffron-lane-090-back.jpg"
+    ]
+  },
+  {
+    "brand": "Saffron Lane",
+    "name": "Utility Field Jacket",
+    "description": "A structured outer layer with a full-length front fastening and pockets. Saffron Lane's utility field jacket in black, made for women.",
+    "price": 10590,
+    "currency": "PKR",
+    "category": "Jackets",
+    "gender": "women",
+    "colour": "Black",
+    "season": "autumn",
+    "occasion": "casual",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "product_url": "https://saffronlane.example/products/utility-field-jacket-women-black",
+    "image_urls": [
+      "/static/catalogue/saffron-lane-091-front.jpg",
+      "/static/catalogue/saffron-lane-091-back.jpg"
+    ]
+  }
+]

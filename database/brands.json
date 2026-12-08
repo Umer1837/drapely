@@ -1,0 +1,12 @@
+[
+  { "name": "Limelight", "websiteUrl": "https://www.limelight.pk", "feedType": "shopify", "defaultGender": "women" },
+  { "name": "Beechtree", "websiteUrl": "https://beechtree.pk", "feedType": "shopify", "defaultGender": "women" },
+  { "name": "Generation", "websiteUrl": "https://generation.com.pk", "feedType": "shopify", "defaultGender": "women" },
+  { "name": "Alkaram Studio", "websiteUrl": "https://www.alkaramstudio.com", "feedType": "shopify", "defaultGender": "women" },
+  { "name": "Breakout", "websiteUrl": "https://breakout.com.pk", "feedType": "shopify", "defaultGender": null },
+  { "name": "Outfitters", "websiteUrl": "https://outfitters.com.pk", "feedType": "shopify", "defaultGender": null },
+  { "name": "Bonanza Satrangi", "websiteUrl": "https://bonanzasatrangi.com", "feedType": "shopify", "defaultGender": null },
+  { "name": "Edenrobe", "websiteUrl": "https://edenrobe.com", "feedType": "shopify", "defaultGender": null },
+  { "name": "Charcoal", "websiteUrl": "https://charcoal.com.pk", "feedType": "shopify", "defaultGender": "men" },
+  { "name": "Diners", "websiteUrl": "https://diners.com.pk", "feedType": "shopify", "defaultGender": "men" }
+]
