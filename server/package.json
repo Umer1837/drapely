@@ -1,0 +1,38 @@
+{
+  "name": "drapely-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Drapely REST API - Node.js + Express, four-layer architecture (SDS section 2)",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch-path=src src/index.js",
+    "db:reset": "node scripts/db-reset.js",
+    "tryon:check": "node scripts/check-tryon.js",
+    "catalogue:sync": "node scripts/sync-catalogue.js",
+    "catalogue:preview": "node scripts/preview-live-feeds.js",
+    "catalogue:generate": "node scripts/generate-sample-catalogue.js",
+    "test": "node --test --test-concurrency=1 \"tests/**/*.test.js\"",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.2.12",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "csv-parse": "^5.5.6",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.15.0",
+    "eslint": "^9.15.0",
+    "globals": "^15.12.0",
+    "sharp": "^0.33.5",
+    "supertest": "^7.0.0"
+  }
+}

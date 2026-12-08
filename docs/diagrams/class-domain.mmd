@@ -1,0 +1,111 @@
+%% Drapely - Class Diagram 3.1: Domain classes, User hierarchy and collections
+classDiagram
+    direction TB
+
+    class User {
+        <<abstract>>
+        #id : int
+        #fullName : string
+        #email : string
+        -passwordHash : string
+        #role : string
+        +verifyPassword(plain) bool
+        +getDashboardRoute() string*
+        +getPermissions() List~string~*
+        +toJSON() object
+    }
+    class Customer {
+        -preference : UserPreference
+        -wishlist : Wishlist
+        +getDashboardRoute() string
+        +getPermissions() List~string~
+        +canStartTryOn(todayCount) bool
+    }
+    class Administrator {
+        +getDashboardRoute() string
+        +getPermissions() List~string~
+        +importCatalogue(brand, file) ImportReport
+    }
+    User <|-- Customer
+    User <|-- Administrator
+
+    class UserPreference {
+        -gender : string
+        -sizes : List~string~
+        -brandIds : List~int~
+        -maxBudget : number
+        -seasons : List~string~
+        +isEmpty() bool
+        +matchScore(product) int
+    }
+    class Wishlist {
+        -customerId : int
+        -productIds : Set~int~
+        +add(product) void
+        +remove(productId) void
+        +contains(productId) bool
+        +getAll() List~int~
+    }
+    class ComparisonList {
+        -MAX_ITEMS : int = 4
+        -products : List~Product~
+        +add(product) void
+        +remove(productId) void
+        +isFull() bool
+    }
+    class TryOnSession {
+        -id : int
+        -status : string
+        -photoPath : string
+        -resultUrl : string
+        -providerJobId : string
+        -createdAt : Date
+        +start(provider) void
+        +refreshStatus(provider) void
+        +markFailed(reason) void
+        +isExpired() bool
+    }
+    class Brand {
+        -id : int
+        -name : string
+        -websiteUrl : string
+        -isActive : bool
+        -adapter : BrandAdapter
+        +activate() void
+        +deactivate() void
+        +loadProducts(source) List~Product~
+    }
+    class Product {
+        -id : int
+        -name : string
+        -price : number
+        -currency : string
+        -colour : string
+        -sizes : List~string~
+        -images : List~string~
+        -productUrl : string
+        +hasSize(size) bool
+        +isWithinBudget(max) bool
+        +getPrimaryImage() string
+    }
+    class Category {
+        -id : int
+        -name : string
+        -gender : string
+    }
+    class SizeChart {
+        -brandId : int
+        -categoryId : int
+        -rows : List~object~
+        +getMeasurements(size) object
+    }
+
+    Customer "1" *-- "0..1" UserPreference : has
+    Customer "1" *-- "1" Wishlist : owns
+    Customer "1" --> "*" TryOnSession : starts
+    Wishlist o-- "*" Product : saves
+    ComparisonList o-- "0..4" Product : compares
+    TryOnSession --> "1" Product : tries on
+    Brand "1" o-- "*" Product : lists
+    Product "*" --> "1" Category : belongs to
+    Brand "1" --> "*" SizeChart : publishes

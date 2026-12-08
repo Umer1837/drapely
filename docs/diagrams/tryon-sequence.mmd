@@ -1,0 +1,45 @@
+%% Drapely - Sequence Diagram: UC-07 Generate Virtual Try-On (SDS section 6)
+%% Shows the layers, the polymorphic TryOnProvider, status polling and error handling
+sequenceDiagram
+    actor C as Customer
+    participant UI as React Try-On page
+    participant API as TryOnController
+    participant S as TryOnService
+    participant R as TryOnRepository
+    participant P as TryOnProvider
+
+    C->>UI: Upload photo and click Generate
+    UI->>API: POST /api/tryon with photo, productId and JWT
+    API->>API: authenticate, check JPG or PNG up to 10 MB
+    alt invalid file
+        API-->>UI: 400 ValidationError
+        UI-->>C: Please upload a JPG or PNG image up to 10 MB.
+    else valid file
+        API->>S: startSession(customer, product, photo)
+        S->>R: countSessionsToday(customerId)
+        R-->>S: count
+        alt count is 10 or more
+            S-->>API: throw LimitExceededError
+            API-->>UI: 429 Daily try-on limit reached.
+        else under the limit
+            S->>P: submit(photo, garmentImage)
+            Note left of P: Fashn or Mock provider
+            P-->>S: jobId
+            S->>R: insert session with status Queued
+            S-->>API: sessionId
+            API-->>UI: 201 sessionId
+            loop every 3 seconds until Completed or Failed
+                UI->>API: GET /api/tryon/sessionId
+                API->>S: refreshStatus(sessionId)
+                S->>P: getStatus(jobId)
+                P-->>S: status and resultUrl
+                S->>R: update session
+                API-->>UI: current status
+            end
+            alt Completed
+                UI-->>C: Show result beside the product image
+            else Failed or no result after 60 seconds
+                UI-->>C: Show try-on failure message
+            end
+        end
+    end

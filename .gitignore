@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Secrets (NFR-08, C-06): never commit real keys or passwords
+.env
+.env.*
+!.env.example
+
+# Runtime data
+server/uploads/
+server/.data/
+*.log
+
+# Build output
+client/dist/
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db

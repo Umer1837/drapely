@@ -1,0 +1,58 @@
+---
+config:
+  flowchart:
+    wrappingWidth: 420
+    nodeSpacing: 28
+    rankSpacing: 36
+---
+%% Drapely - Layered Architecture Diagram (SDS section 2)
+%% Four layers; each layer calls only the layer directly below it.
+flowchart TB
+    Browser(["Customer / Administrator<br/>web browser"])
+
+    subgraph PL["1. Presentation Layer - React.js + Tailwind CSS (runs in the browser)"]
+        direction LR
+        Pages["Pages<br/>Home, Catalogue, Product Detail,<br/>Compare, Wishlist, Try-On, Profile, Admin"]
+        Components["Components<br/>ProductCard, FilterSidebar,<br/>CompareTable, TryOnStatus, ErrorBanner"]
+        ApiClient["API client<br/>adds JWT header,<br/>turns error JSON into messages"]
+        Pages --> Components
+        Pages --> ApiClient
+    end
+
+    subgraph AL["2. API Layer - Express.js"]
+        direction LR
+        Routes["Routes<br/>/api/auth, /api/products, /api/compare,<br/>/api/wishlist, /api/recommendations,<br/>/api/tryon, /api/admin"]
+        Middleware["Middleware<br/>authenticate (JWT), authorize (role),<br/>validateInput, uploadPhoto, errorHandler"]
+        Controllers["Controllers<br/>Auth, Product, Wishlist,<br/>TryOn, Admin"]
+        Routes --> Middleware --> Controllers
+    end
+
+    subgraph BL["3. Business Logic Layer - services, domain classes, adapters"]
+        direction LR
+        Services["Services<br/>AuthService, CatalogueService, SearchService,<br/>ComparisonService, WishlistService,<br/>RecommendationEngine, TryOnService,<br/>BrandImportService"]
+        Domain["Domain classes<br/>User, Customer, Administrator,<br/>Brand, Product, Wishlist,<br/>ComparisonList, TryOnSession"]
+        Adapters["Polymorphic adapters<br/>BrandAdapter: Sample, Json, Csv<br/>TryOnProvider: Fashn, Mock<br/>RecommendationStrategy: Preference, Newest"]
+        Services --> Domain
+        Services --> Adapters
+    end
+
+    subgraph DL["4. Data Access Layer - repositories (node-postgres)"]
+        direction LR
+        Repos["UserRepository, ProductRepository, BrandRepository,<br/>WishlistRepository, PreferenceRepository, TryOnRepository"]
+    end
+
+    DB[("PostgreSQL<br/>11 tables")]
+    Files[("Upload storage<br/>photos deleted after 24 h")]
+    Fashn["FASHN AI API<br/>external"]
+    Feeds["Brand feed files<br/>JSON / CSV"]
+    BrandSites["Brand websites<br/>external"]
+
+    Browser -->|"HTTPS"| PL
+    PL -->|"REST JSON over HTTPS + JWT"| AL
+    AL -->|"method calls"| BL
+    BL -->|"method calls"| DL
+    DL -->|"parameterised SQL"| DB
+    BL -->|"store / delete photos"| Files
+    BL -->|"HTTPS: submit job, poll status"| Fashn
+    Feeds -->|"uploaded by Administrator"| BL
+    PL -.->|"Buy on Brand, new tab"| BrandSites

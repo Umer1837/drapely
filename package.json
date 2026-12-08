@@ -1,0 +1,25 @@
+{
+  "name": "drapely",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Drapely - multi-brand fashion discovery platform (SEL-311 Software Construction CEP)",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,client -c blue,magenta \"npm run dev -w server\" \"npm run dev -w client\"",
+    "db:reset": "npm run db:reset -w server",
+    "catalogue:generate": "npm run catalogue:generate -w server",
+    "test": "npm test -w server",
+    "lint": "npm run lint -w server && npm run lint -w client",
+    "build": "npm run build -w client",
+    "start": "npm start -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
