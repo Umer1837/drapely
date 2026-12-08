@@ -1,0 +1,214 @@
+%% Drapely - Class Diagram (SDS section 3)
+%% Inheritance: User, BrandAdapter, TryOnProvider, RecommendationStrategy, AppError
+%% Polymorphic methods are marked * (abstract in the base class, overridden in subclasses)
+classDiagram
+    direction TB
+
+    %% ---------- Users ----------
+    class User {
+        <<abstract>>
+        #id : int
+        #fullName : string
+        #email : string
+        -passwordHash : string
+        #role : string
+        +verifyPassword(plain) bool
+        +getDashboardRoute() string*
+        +getPermissions() List~string~*
+        +toJSON() object
+    }
+    class Customer {
+        -preference : UserPreference
+        -wishlist : Wishlist
+        +getDashboardRoute() string
+        +getPermissions() List~string~
+        +canStartTryOn(todayCount) bool
+    }
+    class Administrator {
+        +getDashboardRoute() string
+        +getPermissions() List~string~
+        +importCatalogue(brand, file) ImportReport
+    }
+    User <|-- Customer
+    User <|-- Administrator
+
+    class UserPreference {
+        -gender : string
+        -sizes : List~string~
+        -brandIds : List~int~
+        -categoryIds : List~int~
+        -maxBudget : number
+        -seasons : List~string~
+        +isEmpty() bool
+        +matchScore(product) int
+    }
+
+    %% ---------- Catalogue ----------
+    class Brand {
+        -id : int
+        -name : string
+        -websiteUrl : string
+        -isActive : bool
+        -adapter : BrandAdapter
+        +activate() void
+        +deactivate() void
+        +loadProducts(source) List~Product~
+    }
+    class Category {
+        -id : int
+        -name : string
+        -gender : string
+    }
+    class Product {
+        -id : int
+        -name : string
+        -price : number
+        -currency : string
+        -colour : string
+        -season : string
+        -occasion : string
+        -sizes : List~string~
+        -images : List~string~
+        -productUrl : string
+        +hasSize(size) bool
+        +isWithinBudget(max) bool
+        +getPrimaryImage() string
+    }
+    class SizeChart {
+        -brandId : int
+        -categoryId : int
+        -rows : List~object~
+        +getMeasurements(size) object
+    }
+
+    %% ---------- Collections ----------
+    class Wishlist {
+        -customerId : int
+        -productIds : Set~int~
+        +add(product) void
+        +remove(productId) void
+        +contains(productId) bool
+        +getAll() List~int~
+    }
+    class ComparisonList {
+        -MAX_ITEMS : int = 4
+        -products : List~Product~
+        +add(product) void
+        +remove(productId) void
+        +isFull() bool
+    }
+
+    %% ---------- Brand data adapters (polymorphism) ----------
+    class BrandAdapter {
+        <<abstract>>
+        +fetchProducts(source) List~object~*
+        +validateRow(row) bool
+        +toProduct(row) Product
+    }
+    class SampleCatalogueAdapter {
+        +fetchProducts(source) List~object~
+    }
+    class JsonFeedAdapter {
+        +fetchProducts(source) List~object~
+    }
+    class CsvFeedAdapter {
+        +fetchProducts(source) List~object~
+    }
+    BrandAdapter <|-- SampleCatalogueAdapter
+    BrandAdapter <|-- JsonFeedAdapter
+    BrandAdapter <|-- CsvFeedAdapter
+
+    %% ---------- Virtual try-on (polymorphism) ----------
+    class TryOnProvider {
+        <<abstract>>
+        +submit(personImage, garmentImage) string*
+        +getStatus(jobId) TryOnResult*
+    }
+    class FashnTryOnProvider {
+        -apiKey : string
+        -baseUrl : string
+        +submit(personImage, garmentImage) string
+        +getStatus(jobId) TryOnResult
+    }
+    class MockTryOnProvider {
+        +submit(personImage, garmentImage) string
+        +getStatus(jobId) TryOnResult
+    }
+    TryOnProvider <|-- FashnTryOnProvider
+    TryOnProvider <|-- MockTryOnProvider
+
+    class TryOnSession {
+        -id : int
+        -customerId : int
+        -productId : int
+        -photoPath : string
+        -resultUrl : string
+        -status : string
+        -providerJobId : string
+        -createdAt : Date
+        +start(provider) void
+        +refreshStatus(provider) void
+        +markFailed(reason) void
+        +isExpired() bool
+    }
+
+    %% ---------- Recommendations (polymorphism) ----------
+    class RecommendationStrategy {
+        <<abstract>>
+        +recommend(customer, products) List~Product~*
+    }
+    class PreferenceBasedStrategy {
+        +recommend(customer, products) List~Product~
+    }
+    class NewestProductsStrategy {
+        +recommend(customer, products) List~Product~
+    }
+    RecommendationStrategy <|-- PreferenceBasedStrategy
+    RecommendationStrategy <|-- NewestProductsStrategy
+
+    class RecommendationEngine {
+        -strategy : RecommendationStrategy
+        +selectStrategy(customer) void
+        +getRecommendations(customer, limit) List~Product~
+    }
+
+    %% ---------- Error handling ----------
+    class Error {
+        <<built-in>>
+        +message : string
+    }
+    class AppError {
+        +statusCode : int
+        +code : string
+        +isOperational : bool
+        +toResponse() object
+    }
+    class ValidationError
+    class AuthenticationError
+    class AuthorizationError
+    class NotFoundError
+    class ConflictError
+    class LimitExceededError
+    class ExternalServiceError
+    Error <|-- AppError
+    AppError <|-- ValidationError
+    AppError <|-- AuthenticationError
+    AppError <|-- AuthorizationError
+    AppError <|-- NotFoundError
+    AppError <|-- ConflictError
+    AppError <|-- LimitExceededError
+    AppError <|-- ExternalServiceError
+
+    %% ---------- Associations ----------
+    Customer "1" *-- "1" Wishlist : owns
+    Customer "1" *-- "0..1" UserPreference : has
+    Customer "1" --> "*" TryOnSession : starts
+    Brand "1" o-- "*" Product : lists
+    Product "*" --> "1" Category : belongs to
+    Brand "1" --> "*" SizeChart : publishes
+    Brand --> BrandAdapter : uses
+    Wishlist o-- Product : saves
+    ComparisonList o-- "0..4" Product : compares
+    TryOnSession --> Product : tries on
+    TryOnSession ..> TryOnProvider : calls
+    RecommendationEngine --> RecommendationStrategy : delegates to

@@ -1,0 +1,101 @@
+%% Drapely - Entity Relationship Diagram (SDS section 4)
+%% 11 tables, PostgreSQL. Junction tables: WISHLIST_ITEMS, PRODUCT_SIZES
+erDiagram
+    USERS ||--o| USER_PREFERENCES : "has"
+    USERS ||--o{ WISHLIST_ITEMS : "saves"
+    PRODUCTS ||--o{ WISHLIST_ITEMS : "saved in"
+    USERS ||--o{ TRYON_SESSIONS : "starts"
+    PRODUCTS ||--o{ TRYON_SESSIONS : "tried on in"
+    BRANDS ||--o{ PRODUCTS : "lists"
+    CATEGORIES ||--o{ PRODUCTS : "classifies"
+    PRODUCTS ||--|{ PRODUCT_IMAGES : "has"
+    PRODUCTS ||--o{ PRODUCT_SIZES : "available in"
+    SIZES ||--o{ PRODUCT_SIZES : "used by"
+    BRANDS ||--o{ SIZE_CHARTS : "publishes"
+    CATEGORIES ||--o{ SIZE_CHARTS : "applies to"
+
+    USERS {
+        serial id PK
+        varchar full_name
+        varchar email UK
+        varchar password_hash
+        varchar role "customer or admin"
+        int failed_logins
+        timestamp locked_until
+        timestamp created_at
+    }
+    USER_PREFERENCES {
+        int user_id PK, FK
+        varchar gender
+        jsonb sizes
+        jsonb brand_ids
+        jsonb category_ids
+        numeric max_budget
+        jsonb seasons
+    }
+    BRANDS {
+        serial id PK
+        varchar name UK
+        varchar logo_url
+        varchar website_url
+        varchar feed_type "sample, json or csv"
+        boolean is_active
+    }
+    CATEGORIES {
+        serial id PK
+        varchar name
+        varchar gender
+    }
+    PRODUCTS {
+        serial id PK
+        int brand_id FK
+        int category_id FK
+        varchar name
+        text description
+        numeric price
+        char currency
+        varchar colour
+        varchar season
+        varchar occasion
+        varchar product_url
+        int redirect_count
+        boolean is_active
+        timestamp created_at
+    }
+    PRODUCT_IMAGES {
+        serial id PK
+        int product_id FK
+        varchar image_url
+        boolean is_primary
+    }
+    SIZES {
+        serial id PK
+        varchar label UK "S, M, L, 32"
+    }
+    PRODUCT_SIZES {
+        int product_id PK, FK
+        int size_id PK, FK
+    }
+    SIZE_CHARTS {
+        serial id PK
+        int brand_id FK
+        int category_id FK
+        jsonb chart_data
+    }
+    WISHLIST_ITEMS {
+        int user_id PK, FK
+        int product_id PK, FK
+        timestamp added_at
+    }
+    TRYON_SESSIONS {
+        serial id PK
+        int user_id FK
+        int product_id FK
+        varchar photo_path
+        varchar result_url
+        varchar status "queued, processing, completed, failed"
+        varchar provider_job_id
+        varchar error_message
+        timestamp created_at
+        timestamp completed_at
+    }

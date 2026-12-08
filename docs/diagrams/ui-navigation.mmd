@@ -1,0 +1,36 @@
+%% Drapely - UI Navigation Diagram (SDS section 7)
+flowchart LR
+    Home["UI-01 Home<br/>search bar, recommendations"]
+    Auth["UI-02 Login / Register"]
+    Cat["UI-03 Catalogue<br/>filters, sort, product grid"]
+    Detail["UI-04 Product Detail<br/>images, sizes, size chart"]
+    Compare["UI-05 Compare<br/>up to 4 products"]
+    Wish["UI-06 Wishlist"]
+    TryOn["UI-07 Virtual Try-On<br/>upload, live status, result"]
+    Profile["UI-08 Profile and Preferences"]
+    Brand(["Brand website<br/>new tab"])
+    Dash["UI-09 Admin Dashboard"]
+    Manage["UI-10 Brands and Products<br/>feed import, size charts"]
+
+    Home -->|"search or browse"| Cat
+    Home -->|"recommended product"| Detail
+    Cat -->|"open product"| Detail
+    Detail -->|"Compare"| Compare
+    Compare -->|"open product"| Detail
+    Detail -->|"Add to Wishlist"| Wish
+    Wish -->|"open product"| Detail
+    Detail -->|"Try On"| TryOn
+    Detail -.->|"Buy on Brand"| Brand
+    Home -->|"account menu"| Profile
+    Profile -->|"save preferences"| Home
+
+    Auth -->|"Customer login"| Home
+    Auth -->|"Administrator login"| Dash
+    Dash --> Manage
+
+    Detail -.->|"Guest clicks Wishlist or Try On"| Auth
+
+    classDef customer stroke-dasharray: 4 3
+    classDef admin fill:#fdf1e6,stroke:#c46a1a
+    class Wish,TryOn,Profile customer
+    class Dash,Manage admin

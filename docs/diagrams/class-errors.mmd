@@ -1,0 +1,44 @@
+%% Drapely - Class Diagram 3.3: Error class hierarchy
+classDiagram
+    direction TB
+    class Error {
+        <<built-in>>
+        +message : string
+    }
+    class AppError {
+        +statusCode : int
+        +code : string
+        +isOperational : bool
+        +toResponse() object
+    }
+    class ValidationError {
+        statusCode = 400
+        +fields : List~string~
+    }
+    class AuthenticationError {
+        statusCode = 401
+    }
+    class AuthorizationError {
+        statusCode = 403
+    }
+    class NotFoundError {
+        statusCode = 404
+    }
+    class ConflictError {
+        statusCode = 409
+    }
+    class LimitExceededError {
+        statusCode = 429
+    }
+    class ExternalServiceError {
+        statusCode = 502
+        +service : string
+    }
+    Error <|-- AppError
+    AppError <|-- ValidationError
+    AppError <|-- AuthenticationError
+    AppError <|-- AuthorizationError
+    AppError <|-- NotFoundError
+    AppError <|-- ConflictError
+    AppError <|-- LimitExceededError
+    AppError <|-- ExternalServiceError

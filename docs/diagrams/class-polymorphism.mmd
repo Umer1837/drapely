@@ -1,0 +1,70 @@
+%% Drapely - Class Diagram 3.2: Polymorphic hierarchies (abstract methods marked *)
+classDiagram
+    direction LR
+
+    class Brand {
+        -adapter : BrandAdapter
+        +loadProducts(source) List~Product~
+    }
+    class BrandAdapter {
+        <<abstract>>
+        +fetchProducts(source) List~object~*
+        +validateRow(row) bool
+        +toProduct(row) Product
+    }
+    class SampleCatalogueAdapter {
+        +fetchProducts(source) List~object~
+    }
+    class JsonFeedAdapter {
+        +fetchProducts(source) List~object~
+    }
+    class CsvFeedAdapter {
+        +fetchProducts(source) List~object~
+    }
+    Brand --> BrandAdapter : uses
+    BrandAdapter <|-- SampleCatalogueAdapter
+    BrandAdapter <|-- JsonFeedAdapter
+    BrandAdapter <|-- CsvFeedAdapter
+
+    class TryOnService {
+        -provider : TryOnProvider
+        +startSession(customer, product, photo) int
+        +refreshStatus(sessionId) string
+    }
+    class TryOnProvider {
+        <<abstract>>
+        +submit(personImage, garmentImage) string*
+        +getStatus(jobId) TryOnResult*
+    }
+    class FashnTryOnProvider {
+        -apiKey : string
+        -baseUrl : string
+        +submit(personImage, garmentImage) string
+        +getStatus(jobId) TryOnResult
+    }
+    class MockTryOnProvider {
+        +submit(personImage, garmentImage) string
+        +getStatus(jobId) TryOnResult
+    }
+    TryOnService --> TryOnProvider : calls
+    TryOnProvider <|-- FashnTryOnProvider
+    TryOnProvider <|-- MockTryOnProvider
+
+    class RecommendationEngine {
+        -strategy : RecommendationStrategy
+        +selectStrategy(customer) void
+        +getRecommendations(customer, limit) List~Product~
+    }
+    class RecommendationStrategy {
+        <<abstract>>
+        +recommend(customer, products) List~Product~*
+    }
+    class PreferenceBasedStrategy {
+        +recommend(customer, products) List~Product~
+    }
+    class NewestProductsStrategy {
+        +recommend(customer, products) List~Product~
+    }
+    RecommendationEngine --> RecommendationStrategy : delegates to
+    RecommendationStrategy <|-- PreferenceBasedStrategy
+    RecommendationStrategy <|-- NewestProductsStrategy
