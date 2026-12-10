@@ -3,7 +3,7 @@ import { asyncHandler } from '../middleware/asyncHandler.js';
 /** HTTP in/out for accounts. No business rules here (SDS 2.3). */
 export class AuthController {
   #auth;
-
+/**commiting typeshi new pics ig*/
   constructor({ authService }) {
     this.#auth = authService;
   }
