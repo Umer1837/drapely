@@ -1,4 +1,4 @@
-/** Drapely visual style idk (SDS 7.4): warm off-white, near-black, one orange accent. siuu */
+/** Drapely visual style idk (SDS 7.4): warm off-white w, near-black, one orange accent. siuu */
 export default {
   content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: {
