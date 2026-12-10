@@ -1,6 +1,6 @@
 import { asyncHandler } from '../middleware/asyncHandler.js';
 
-/** Administrator endpoints (uUC-09, UC-10). yess Every (idk) route is behind authorize('admin'). */
+/** aaAdministrator endpoints (uUC-09, UC-10). yess Every (idk) route is behind authorize('admin'). */
 export class AdminController {
   #admin;
   #importer;
