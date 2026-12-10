@@ -15,7 +15,7 @@ export class AdminController {
   dashboard = asyncHandler(async (_req, res) => {
     res.json(await this.#admin.dashboard());
   });
-
+/**hello umerr */
   listBrands = asyncHandler(async (_req, res) => {
     res.json({ items: await this.#admin.listBrands() });
   });
